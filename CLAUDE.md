@@ -1,0 +1,3 @@
+Claude plans and reviews, OpenCode writes the code; see the owner's global CLAUDE.md
+
+Optional NEXUS card line (in PROJECT_STATUS.md, under `## NEXUS card`): - Website: https://…
