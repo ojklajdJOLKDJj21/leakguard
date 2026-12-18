@@ -1,6 +1,10 @@
 # Run queue
 
-Nothing planned yet. Describe what to build and ask Claude to plan the first run.
+## Done
+- run-v01: leakguard v0.1 (scanner, 6 rules, JSON output, pre-push hook, tests)
+
+## Order
+(nothing queued)
 
 ## Waiting for you
 

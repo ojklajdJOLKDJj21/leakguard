@@ -1,0 +1,12 @@
+{
+  "name": "leakguard",
+  "version": "0.1.0",
+  "description": "Zero-dependency scanner that finds leaked API keys and passwords in a folder before you push",
+  "type": "module",
+  "bin": { "leakguard": "bin/leakguard.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "files": ["bin", "src"],
+  "keywords": ["secrets", "security", "scanner", "git", "pre-push", "cli"]
+}
